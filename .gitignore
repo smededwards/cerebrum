@@ -1,0 +1,10 @@
+# Exclude
+
+## MacOS Finder (System Explorer) View States
+.DS_Store
+
+## Exclude Obsidian Settings
+.obsidian
+
+## Exclude Visual Studio Code Settings
+.vscode

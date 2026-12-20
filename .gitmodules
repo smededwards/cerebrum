@@ -1,0 +1,5 @@
+# Git submodules for the Cerebrum project
+
+[submodule "Projects/Stylus/Poetry/Absentia"]
+	path = Projects/Stylus/Poetry/Absentia
+	url = git@github.com:smededwards/absent-light.git
