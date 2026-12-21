@@ -1,0 +1,101 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.basename.lower() != "readme"
+    - or:
+        - file.inFolder("Cerebrum/Projects")
+        - file.inFolder("Cerebrum/Areas")
+    - file.basename == file.folder.split("/").reverse()[0]
+    - or:
+        - note.type == "project"
+        - note.type == "area"
+    - or:
+        - note.status == "active"
+        - note.status == "paused"
+formulas:
+  record_name: file.asLink(file.folder.split("/").reverse()[0])
+properties:
+  formula.record_name:
+    displayName: Project Or Area
+  note.next_action:
+    displayName: Next Action
+  note.due_date:
+    displayName: Due Date
+  note.priority:
+    displayName: Priority
+  note.review_date:
+    displayName: Review Date
+  note.status:
+    displayName: Status
+views:
+  - type: kanban
+    name: Attention Board
+    filters:
+      and:
+        - note.status == "active"
+        - note.next_action != null
+        - note.next_action != ""
+    groupBy:
+      property: priority
+      direction: ASC
+    groupOrder:
+      - critical
+      - high
+      - medium
+      - low
+    order:
+      - formula.record_name
+      - next_action
+      - due_date
+      - priority
+  - type: table
+    name: Deadlines
+    filters:
+      and:
+        - note.status == "active"
+        - note.due_date != null
+        - note.due_date <= today() + "7d"
+    order:
+      - due_date
+      - formula.record_name
+      - next_action
+    sort:
+      - property: due_date
+        direction: ASC
+  - type: table
+    name: Reviews Due
+    filters:
+      and:
+        - or:
+            - note.status == "active"
+            - note.status == "paused"
+        - note.review_date != null
+        - note.review_date != ""
+        - note.review_date <= today()
+    order:
+      - review_date
+      - formula.record_name
+      - status
+    sort:
+      - property: review_date
+        direction: ASC
+  - type: table
+    name: Needs Metadata
+    filters:
+      and:
+        - note.status == "active"
+        - or:
+            - and:
+                - note.type == "project"
+                - or:
+                    - note.next_action == null
+                    - note.next_action == ""
+            - and:
+                - note.type == "area"
+                - or:
+                    - note.review_date == null
+                    - note.review_date == ""
+    order:
+      - formula.record_name
+      - type
+      - priority

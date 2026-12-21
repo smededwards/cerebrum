@@ -4,6 +4,11 @@
 >
 > — **David Allen**, , creator of the *Getting Things Done (GTD)* productivity method.
 
+## Start Here
+
+- [Dashboard](Dashboard.md) shows current attention across Projects and Areas.
+- [Projects](Projects/Projects.md), [Areas](Areas/Areas.md), and [Resources](Resources/Resources.md) provide the main catalogues.
+
 ## Purpose
 
 Cerebrum is a Personal Knowledge Management (PKM) base. It is a vault for useful knowledge, decisions and instructions, available across various tools. It is designed to support the work of the mind, not replace it.
