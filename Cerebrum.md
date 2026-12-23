@@ -2,7 +2,7 @@
 
 > "Your mind is for having ideas, not holding them."
 >
-> — **David Allen**, , creator of the *Getting Things Done (GTD)* productivity method.
+> — **David Allen**, creator of the *Getting Things Done (GTD)* productivity method.
 
 ## Start Here
 
@@ -11,13 +11,7 @@
 
 ## Purpose
 
-Cerebrum is a Personal Knowledge Management (PKM) base. It is a vault for useful knowledge, decisions and instructions, available across various tools. It is designed to support the work of the mind, not replace it.
-
-The based on Second Brain principles, Cerebrum is a system for capturing, organising and retrieving information. It is designed to support the work of the mind, not replace it.
-
-It involves capturing information from various sources, organising it into a coherent structure, and retrieving it when needed. It is designed to support the work of the mind, not replace it.
-
-It will also incorporate aspects of Bullet Journaling, as well as the principles of Getting Things Done (GTD), to create a comprehensive system for managing personal knowledge.
+Cerebrum is a personal knowledge management vault for useful knowledge, decisions and instructions. It draws on Second Brain and Getting Things Done principles to capture, organise and retrieve information, supporting the work of the mind rather than replacing it.
 
 ## Operating Rules
 
@@ -25,6 +19,37 @@ Detailed records stay in their source systems, with links here when context is n
 
 Build the vault as needs emerge. Recover material from Cerebrum-Arc deliberately when useful. Lucian only accesses this live vault.
 
-# Name
+## Locations Directory
 
-Cerebrum is the largest part of the human brain, responsible for thought, memory and decision-making. It is also the name of the vault that holds my personal knowledge base.
+Corrected against the current vault tree, local Developer folders, live Drive folder hierarchy, and available Codex project listings. Gmail/Calendar/Tasks/Keep values are not treated as verified unless an exact current match was found. Absentia remains excluded per vault guidance.
+
+| Name | Type | Canonical note | Developer | Drive path | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Athena | System | [Systems/Athena.md](Systems/Athena.md) | `~/Developer/athena` | N/A | No Drive Systems folder |
+| Cerebrum | System | [Cerebrum.md](Cerebrum.md) | `N/A` | N/A | No local clone verified |
+| Apollo | Area | [Areas/Apollo/Apollo.md](Areas/Apollo/Apollo.md) | `N/A` | `Cerebrum/Areas/Apollo` | Drive verified |
+| Chiron | Area | [Areas/Chiron/Chiron.md](Areas/Chiron/Chiron.md) | `N/A` | `Cerebrum/Areas/Chiron` | Drive folder created and verified |
+| Perseus | Area | [Areas/Perseus/Perseus.md](Areas/Perseus/Perseus.md) | `N/A` | `Cerebrum/Areas/Perseus` | Drive verified |
+| Zeno | Area | [Areas/Zeno/Zeno.md](Areas/Zeno/Zeno.md) | `N/A` | `Cerebrum/Areas/Zeno` | Drive verified |
+| Libra | Area | [Areas/Zeno/Libra/Libra.md](Areas/Zeno/Libra/Libra.md) | `N/A` | `Cerebrum/Areas/Zeno/Libra` | Drive verified |
+| Artemis | Project | [Projects/Artemis/Artemis.md](Projects/Artemis/Artemis.md) | `N/A` | `Cerebrum/Projects/Artemis` | Drive verified |
+| Effemeral | Project | [Projects/Minerva/Effemeral/Effemeral.md](Projects/Minerva/Effemeral/Effemeral.md) | `~/Developer/effemeral/effemeral.fm` | `Cerebrum/Projects/Minerva/Effemeral` | Drive verified |
+| Flux | Project | [Projects/Minerva/Aeon/Flux/Flux.md](Projects/Minerva/Aeon/Flux/Flux.md) | `N/A` | `Cerebrum/Projects/Minerva/Aeon/Flux` | Drive verified |
+| Medusa | Project | [Projects/Medusa/Medusa.md](Projects/Medusa/Medusa.md) | `N/A` | `Cerebrum/Projects/Medusa` | Divorce and broader court records; child-arrangements work is in Themis |
+| Themis | Project | [Projects/Themis/Themis.md](Projects/Themis/Themis.md) | `N/A` | `Cerebrum/Projects/Themis` | Drive folder created and verified |
+| Minerva | Project | [Projects/Minerva/Minerva.md](Projects/Minerva/Minerva.md) | `N/A` | `Cerebrum/Projects/Minerva` | Drive verified |
+| Mantarray | Project | [Projects/Minerva/Mantarray/Mantarray.md](Projects/Minerva/Mantarray/Mantarray.md) | `N/A` | `Cerebrum/Projects/Minerva/Mantarray` | Drive verified |
+| Rosetta | Project | [Projects/Minerva/Rosetta/Rosetta.md](Projects/Minerva/Rosetta/Rosetta.md) | `N/A` | `Cerebrum/Projects/Minerva/Rosetta` | Drive folder created and verified |
+| Oishin (app/repo: Oisin) | Project | [Projects/Minerva/Oishin/Oishin.md](Projects/Minerva/Oishin/Oishin.md) | `~/Developer/oisin` | `Cerebrum/Projects/Minerva/Oishin` | Vault name differs; unresolved |
+| Plutus | Area | [Areas/Plutus/Plutus.md](Areas/Plutus/Plutus.md) | `N/A` | `Cerebrum/Areas/Plutus` | CSV type/path corrected |
+| Aeon | Project | [Projects/Minerva/Aeon/Aeon.md](Projects/Minerva/Aeon/Aeon.md) | `~/Developer/portfolio/aeon` | `Cerebrum/Projects/Minerva/Aeon` | Drive verified |
+| Auger | Project | [Projects/Minerva/Rune/Auger/Auger.md](Projects/Minerva/Rune/Auger/Auger.md) | `N/A` | `Cerebrum/Projects/Minerva/Rune/Auger` | Drive verified |
+| Obel | Project | [Projects/Minerva/Obel/Obel.md](Projects/Minerva/Obel/Obel.md) | `~/Developer/portfolio/obel` | `Cerebrum/Projects/Minerva/Obel` | Drive verified |
+| Portfolio | Project | [Projects/Minerva/Portfolio/Portfolio.md](Projects/Minerva/Portfolio/Portfolio.md) | `~/Developer/portfolio/portfolio` | `Cerebrum/Projects/Minerva/Portfolio` | Drive verified |
+| Rune | Project | [Projects/Minerva/Rune/Rune.md](Projects/Minerva/Rune/Rune.md) | `~/Developer/portfolio/rune` | `Cerebrum/Projects/Minerva/Rune` | Drive verified |
+| Sinora | Project | [Projects/Minerva/Sinora/Sinora.md](Projects/Minerva/Sinora/Sinora.md) | `~/Developer/sinora` | `Cerebrum/Projects/Minerva/Sinora` | Capitalization corrected |
+| Stylus | Project | [Projects/Stylus/Stylus.md](Projects/Stylus/Stylus.md) | `N/A` | `Cerebrum/Projects/Stylus` | Drive verified |
+| Corvus | Protocol | [Protocols/Corvus/Corvus.md](Protocols/Corvus/Corvus.md) | `~/Developer/athena/protocols/corvus` | `Cerebrum/Protocols/Corvus` | Drive verified |
+| Janus | Protocol | [Protocols/Janus/Janus.md](Protocols/Janus/Janus.md) | `~/Developer/athena/protocols/janus` | `Cerebrum/Protocols/Janus` | Drive verified |
+| Lucian | Protocol | [Protocols/Lucian/Lucian.md](Protocols/Lucian/Lucian.md) | `~/Developer/athena/protocols/lucian` | `Cerebrum/Protocols/Lucian` | Drive verified |
+| Samsara | Protocol | [Protocols/Samsara/Samsara.md](Protocols/Samsara/Samsara.md) | `~/Developer/athena/protocols/samsara` | `Cerebrum/Protocols/Samsara` | Drive verified |

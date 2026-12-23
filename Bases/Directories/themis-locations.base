@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.basename.lower() != "readme"
+    - note.directory_owner == "themis"
+properties:
+  file.name:
+    displayName: Location
+  note.service:
+    displayName: Service
+  note.external_url:
+    displayName: Open Location
+  note.gdrive_path:
+    displayName: Drive Path
+  note.path:
+    displayName: Local Path
+  note.last_verified:
+    displayName: Last Checked
+views:
+  - type: table
+    name: Locations
+    order:
+      - file.name
+      - service
+      - external_url
+      - gdrive_path
+      - path
+      - last_verified

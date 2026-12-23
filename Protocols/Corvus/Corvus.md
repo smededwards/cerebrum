@@ -1,14 +1,48 @@
+---
+title: "Corvus"
+aliases:
+  - corvus
+type: protocol
+created: "2026-12-19"
+last_updated: "2026-12-23"
+status: active
+intention: "Review correspondence and preserve source-linked follow-up actions in the existing canonical records."
+tags:
+  - protocol/corvus
+priority: medium
+next_action: "review relevant Gmail and Communications Log sources, then update only the canonical records that own supported follow-ups."
+due_date: null
+review_date: null
+---
 # Corvus
 
-## Connected Services
+See [[Directory]] for related locations and selected source files.
 
-| Service | Label / list | Link / path |
-| --- | --- | --- |
-| Google Drive | Corvus | [Open Drive folder](https://drive.google.com/drive/folders/1JYQ9Mb1ciERKEl_6H_WjkR7yNosCBvwE) |
-| Gmail | [Add Gmail label](#) | [Add Gmail link](#) |
-| Google Tasks | [Add task list](#) | [Add task list link](#) |
-| Google Calendar | [Add calendar](#) | [Add calendar link](#) |
-| Codex | [Add Codex folder](#) | [Add Codex link](#) |
-| Local folder | [Add folder name](#) | [Add local path](#) |
-| GitHub | [Add repository](#) | [Add GitHub link](#) |
-| Other | [Add label](#) | [Add link](#) |
+## Purpose
+
+Corvus reviews correspondence and identifies source-backed replies, follow-ups, missed contacts, waiting items, and items to review later. Keep reusable instructions in Athena and personal follow-up records in their existing Cerebrum Project or Area notes.
+
+## Sources
+
+- Review relevant Gmail and the Perseus Communications Log when access is available. Start with the latest 48 hours and look back only to resolve an open candidate.
+- Treat the communications log and call transcripts as sources. Preserve a direct message, row, or file link in any update.
+- Check Calendar and Tasks only when an authorised connector is available. Report an unavailable source as unverified.
+- The Corvus Drive folder is a folder pointer, not a destination for new records.
+
+## Review And Updates
+
+1. Read the relevant source and confirm it belongs in a follow-up review.
+2. Deduplicate by message ID, log record ID, or source row. Distinguish what the source says from interpretation.
+3. Classify the item as Needs A Reply, Needs A Follow-Up, Missed Contact, Waiting For Someone Else, or Review Later.
+4. Record one supported next action, priority, and a real due or review date when the source provides one. Leave unknown details unknown.
+5. Update only an existing canonical Project or Area record that owns the information. Preserve its structure and source link. If no record owns the item, report it without creating a queue or new record.
+6. Keep current Workspace sources read-only. Do not send, call, mark messages read, change labels, or delete anything. Ask before creating or changing a draft, task, event, or Drive file.
+7. A Drive write requires an exact approved destination file and, for Sheets, an exact tab and range. Show the source, current value, and proposed change first; confirm the write and read it back. A folder listing is never a write target.
+
+## Boundaries
+
+- Do not infer intent from silence or an unanswered message.
+- Keep sensitive details to the minimum needed for the decision.
+- Do not treat unavailable sources as proof that no contact or event occurred.
+- Do not replace safeguarding, clinical, or legal processes.
+- Report what was checked, the refresh time, and any unavailable sources.

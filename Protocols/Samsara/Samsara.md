@@ -1,14 +1,19 @@
+---
+title: "Samsara"
+aliases:
+  - samsara
+type: protocol
+created: "2026-12-19"
+last_updated: "2026-12-23"
+status: active
+intention: "Samsara guides the 90-day review cycle and carries its outcomes into weekly planning."
+tags:
+  - protocol/samsara
+priority: medium
+next_action: "Define the first 90-day review checklist and outputs."
+due_date: null
+review_date: null
+---
 # Samsara
 
-## Connected Services
-
-| Service | Label / list | Link / path |
-| --- | --- | --- |
-| Google Drive | Samsara | [Open Drive folder](https://drive.google.com/drive/folders/11BYDQxKGx0qeArkf1FBxeCYuC4wJhjK_) |
-| Gmail | [Add Gmail label](#) | [Add Gmail link](#) |
-| Google Tasks | [Add task list](#) | [Add task list link](#) |
-| Google Calendar | [Add calendar](#) | [Add calendar link](#) |
-| Codex | [Add Codex folder](#) | [Add Codex link](#) |
-| Local folder | [Add folder name](#) | [Add local path](#) |
-| GitHub | [Add repository](#) | [Add GitHub link](#) |
-| Other | [Add label](#) | [Add link](#) |
+See [[Directory]] for related locations and selected source files.
