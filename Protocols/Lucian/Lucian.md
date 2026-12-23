@@ -1,14 +1,19 @@
+---
+title: "Lucian"
+aliases:
+  - lucian
+type: protocol
+created: "2026-12-19"
+last_updated: "2026-12-23"
+status: active
+intention: "Lucian runs bespoke integrations and scheduled workflows for Athena, Google Drive and connected services."
+tags:
+  - protocol/lucian
+priority: medium
+next_action: "Define the first recurring workflows for Lucian to run."
+due_date: null
+review_date: null
+---
 # Lucian
 
-## Connected Services
-
-| Service | Label / list | Link / path |
-| --- | --- | --- |
-| Google Drive | Lucian | [Open Drive folder](https://drive.google.com/drive/folders/10NlKoN7xDgxnkyTyPufZZTc06GWAtuAb) |
-| Gmail | [Add Gmail label](#) | [Add Gmail link](#) |
-| Google Tasks | [Add task list](#) | [Add task list link](#) |
-| Google Calendar | [Add calendar](#) | [Add calendar link](#) |
-| Codex | [Add Codex folder](#) | [Add Codex link](#) |
-| Local folder | [Add folder name](#) | [Add local path](#) |
-| GitHub | [Add repository](#) | [Add GitHub link](#) |
-| Other | [Add label](#) | [Add link](#) |
+See [[Directory]] for related locations and selected source files.

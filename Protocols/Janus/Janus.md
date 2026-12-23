@@ -1,14 +1,19 @@
+---
+title: "Janus"
+aliases:
+  - janus
+type: protocol
+created: "2026-12-19"
+last_updated: "2026-12-23"
+status: active
+intention: "Janus is a protocol whose purpose and boundaries still need to be defined."
+tags:
+  - protocol/janus
+priority: medium
+next_action: "Define Janus's role and boundaries before adding workflow instructions."
+due_date: null
+review_date: null
+---
 # Janus
 
-## Connected Services
-
-| Service | Label / list | Link / path |
-| --- | --- | --- |
-| Google Drive | Janus | [Open Drive folder](https://drive.google.com/drive/folders/12Uhu4haDG7jSpI1JflftfbkL-RWiRJLT) |
-| Gmail | [Add Gmail label](#) | [Add Gmail link](#) |
-| Google Tasks | [Add task list](#) | [Add task list link](#) |
-| Google Calendar | [Add calendar](#) | [Add calendar link](#) |
-| Codex | [Add Codex folder](#) | [Add Codex link](#) |
-| Local folder | [Add folder name](#) | [Add local path](#) |
-| GitHub | [Add repository](#) | [Add GitHub link](#) |
-| Other | [Add label](#) | [Add link](#) |
+See [[Directory]] for related locations and selected source files.

@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.basename.lower() != "readme"
+    - note.type == "directory-file"
+    - note.directory_owner == "aeon"
+properties:
+  file.name:
+    displayName: File
+  note.external_service:
+    displayName: Service
+  note.external_url:
+    displayName: Source Link
+  note.drive_path:
+    displayName: Drive Folder
+  note.last_verified:
+    displayName: Last Checked
+views:
+  - type: list
+    name: Drive Files
+    order:
+      - file.name
+      - external_service
+      - external_url
+      - drive_path
+      - last_verified
