@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://docs.google.com/document/d/1kyWRbs9AaCExixK2xD4WoyxhciPniGG-ogVXh8YQF8E/edit)
 
-Drive location: `Cerebrum/Areas/Perseus/Health`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Areas/Perseus/Health`.

@@ -16,7 +16,7 @@ review_date: null
 ---
 # Corvus
 
-See [[Directory]] for related locations and selected source files.
+[[Protocols/Corvus/Directory|Locations and source files]]
 
 ## Purpose
 
@@ -24,7 +24,9 @@ Corvus reviews correspondence and identifies source-backed replies, follow-ups, 
 
 ## Sources
 
-- Review relevant Gmail and the Perseus Communications Log when access is available. Start with the latest 48 hours and look back only to resolve an open candidate.
+- [[Resources/Drive-Folders/corvus-drive-folder|Corvus Drive folder]]
+
+- Review relevant Gmail and the [Communications Log](https://docs.google.com/spreadsheets/d/1jmRoRM0xhKMh4_t-4OSscwqlLiUn8uhXa0zJNoag1mQ/edit) when access is available. Start with the latest 48 hours and look back only to resolve an open candidate.
 - Treat the communications log and call transcripts as sources. Preserve a direct message, row, or file link in any update.
 - Check Calendar and Tasks only when an authorised connector is available. Report an unavailable source as unverified.
 - The Corvus Drive folder is a folder pointer, not a destination for new records.
