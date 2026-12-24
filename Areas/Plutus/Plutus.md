@@ -16,7 +16,7 @@ review_date: 2026-12-26
 ---
 # Plutus
 
-See [[Directory]] for related locations and selected source files.
+[[Areas/Plutus/Directory|Locations and source files]]
 
 ## Responsibility
 
@@ -24,7 +24,7 @@ Plutus is the central place for tracking income, debts, bills and budgeting.
 
 ## Name
 
-Plutus is the Greek personification of wealth. The name reflects this Area's focus on understanding finances and managing debt and income.
+Plutus is the Greek personification of wealth.
 
 ## Current Concern
 
@@ -38,7 +38,7 @@ Keep balances and supporting documents in the financial records. Distinguish an 
 
 ## Sources
 
-Detailed records are stored in the [[Cerebrum/Resources/Drive-Folders/plutus-drive-folder|Plutus Drive folder]].
+Detailed records are stored in the [[Resources/Drive-Folders/plutus-drive-folder|Plutus Drive folder]].
 
 ## Historical Snapshot
 
