@@ -16,7 +16,7 @@ review_date: 2026-12-26
 ---
 # Libra
 
-See [[Directory]] for related locations and selected source files.
+[[Areas/Zeno/Libra/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,7 +24,7 @@ Libra tracks reading and book collections.
 
 ## Name
 
-Libra is Latin for "scales" and is the name of the Scales constellation. The name suits a reading system for tracking books owned, wanted and read.
+Libra is Latin for "scales" and is the name of the Scales constellation.
 
 ## Maintaining This Area
 
@@ -33,3 +33,7 @@ Libra is Latin for "scales" and is the name of the Scales constellation. The nam
 - Next Action:
 - Due Date:
 - Useful Notes And Links:
+
+## Sources
+
+- [[Resources/Drive-Folders/libra-drive-folder|Libra Drive folder]]
