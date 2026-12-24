@@ -37,3 +37,7 @@ Sinora is the chosen name for this application. It has no assigned historical me
 ## Developer Status
 
 Sinora is in `/Users/smededwards/Developer/sinora`. Its milestone table marks `v0.8.0` Reader Workflow active, while the task ledger marks its implementation items complete. Local task reconciliation is in progress and an image asset is untracked; these were left untouched.
+
+## Sources
+
+- [[Projects/Minerva/Sinora/Feeds|Feed list]]
