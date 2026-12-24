@@ -16,4 +16,8 @@ review_date: null
 ---
 # Janus
 
-See [[Directory]] for related locations and selected source files.
+[[Protocols/Janus/Directory|Locations and source files]]
+
+## Sources
+
+- [[Resources/Drive-Folders/janus-drive-folder|Janus Drive folder]]
