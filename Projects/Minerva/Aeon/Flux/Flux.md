@@ -16,7 +16,7 @@ review_date: null
 ---
 # Flux
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Aeon/Flux/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,12 @@ Flux supports the portfolio functionality and plugin customisations that sit wit
 
 ## Name
 
-Flux means a flow or continual change. The name reflects the evolving functionality within Aeon.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+Flux means a flow or continual change.
 
 ## Developer Status
 
 Flux is implemented in `/Users/smededwards/Developer/portfolio/aeon/flux`. It is part of Aeon and has no separate Git checkout or version. Its releases and source changes follow Aeon.
+
+## Sources
+
+- [[Resources/Drive-Folders/flux-drive-folder|Flux Drive folder]]

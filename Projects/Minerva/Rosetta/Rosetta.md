@@ -16,7 +16,7 @@ review_date: null
 ---
 # Rosetta
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Rosetta/Directory|Locations and source files]]
 
 ## Role
 
@@ -25,3 +25,7 @@ The project is a small app that allows a user to get a transcript from a social 
 ## Name
 
 The **Rosetta Stone** is an ancient Egyptian slab carved in 196 BC with the same royal decree in three scripts—hieroglyphs, Demotic, and Ancient Greek—which gave scholars the breakthrough needed to decipher Egyptian hieroglyphs
+
+## Sources
+
+- [[Resources/Drive-Folders/rosetta-drive-folder|Rosetta Drive folder]]
