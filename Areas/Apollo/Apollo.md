@@ -16,7 +16,7 @@ review_date: 2026-12-26
 ---
 # Apollo
 
-See [[Directory]] for related locations and selected source files.
+[[Areas/Apollo/Directory|Locations and source files]]
 
 ## Responsibility
 
@@ -24,7 +24,7 @@ Apollo covers ongoing family relationships and arrangements for Jose and Mariana
 
 ## Name
 
-Apollo is the Greek god associated with light, music, poetry, prophecy and healing. The name represents clarity and steadiness in this Area.
+Apollo is the Greek god associated with light, music, poetry, prophecy and healing.
 
 ## Current Context
 
@@ -36,4 +36,4 @@ Use Open Checks for unresolved questions. Keep preparation notes separate from o
 
 ## Sources
 
-Detailed family records are stored in the [[Cerebrum/Resources/Drive-Folders/apollo-drive-folder|Apollo Drive folder]]. Child-arrangements and contact-centre actions belong in [[../../Projects/Themis/Themis|Themis]]; divorce and broader court records belong in Medusa.
+Detailed family records are stored in the [[Resources/Drive-Folders/apollo-drive-folder|Apollo Drive folder]]. Child-arrangements and contact-centre actions belong in [[Projects/Themis/Themis|Themis]]; divorce and broader court records belong in [[Projects/Medusa/Medusa|Medusa]].
