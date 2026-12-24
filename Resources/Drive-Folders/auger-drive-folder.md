@@ -12,7 +12,7 @@ gdrive_id: "1XMin4SpG3HlgfBaUlh6pRsp3ivh6shH0"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Minerva/Rune/Auger"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Minerva/Rune/Auger/Auger|Auger]]"
+parent_record: "[[Projects/Minerva/Rune/Auger/Auger|Auger]]"
 directory_owner: "auger"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1XMin4SpG3HlgfBaUlh6pRsp3ivh6shH0"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Auger Drive folder](https://drive.google.com/drive/folders/1XMin4SpG3HlgfBaUlh6pRsp3ivh6shH0)
 
-Parent record: [[Cerebrum/Projects/Minerva/Rune/Auger/Auger|Auger]]. This note is a read-only pointer.
+Parent record: [[Projects/Minerva/Rune/Auger/Auger|Auger]]. This note is a read-only pointer.

@@ -12,7 +12,7 @@ gdrive_id: "1D_7-xzE0WqTL7Qt1yJVn6AHVPfTAzPZL"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Stylus"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Stylus/Stylus|Stylus]]"
+parent_record: "[[Projects/Stylus/Stylus|Stylus]]"
 directory_owner: "stylus"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1D_7-xzE0WqTL7Qt1yJVn6AHVPfTAzPZL"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Stylus Drive folder](https://drive.google.com/drive/folders/1D_7-xzE0WqTL7Qt1yJVn6AHVPfTAzPZL)
 
-Parent record: [[Cerebrum/Projects/Stylus/Stylus|Stylus]]. This note is a read-only pointer.
+Parent record: [[Projects/Stylus/Stylus|Stylus]]. This note is a read-only pointer.

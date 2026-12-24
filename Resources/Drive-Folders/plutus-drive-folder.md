@@ -12,7 +12,7 @@ gdrive_id: "1PuQRTsgQ7VKKiXI2iGn3m2nbO-1A9jGE"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Areas/Plutus"
 source: gdrive
-parent_record: "[[Cerebrum/Areas/Plutus/Plutus|Plutus]]"
+parent_record: "[[Areas/Plutus/Plutus|Plutus]]"
 directory_owner: "plutus"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1PuQRTsgQ7VKKiXI2iGn3m2nbO-1A9jGE"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/1PuQRTsgQ7VKKiXI2iGn3m2nbO
 
 [Open Plutus Drive folder](https://drive.google.com/drive/folders/1PuQRTsgQ7VKKiXI2iGn3m2nbO-1A9jGE)
 
-Parent record: [[Cerebrum/Areas/Plutus/Plutus|Plutus]]. This note is a read-only pointer.
+Parent record: [[Areas/Plutus/Plutus|Plutus]]. This note is a read-only pointer.

@@ -12,7 +12,7 @@ gdrive_id: "1owr9Tl9-xsi3-IxKyRGolXg75ti8noTn"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Areas/Chiron"
 source: gdrive
-parent_record: "[[Cerebrum/Areas/Chiron/Chiron.md|Chiron]]"
+parent_record: "[[Areas/Chiron/Chiron.md|Chiron]]"
 directory_owner: "chiron"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1owr9Tl9-xsi3-IxKyRGolXg75ti8noTn"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Chiron Drive folder](https://drive.google.com/drive/folders/1owr9Tl9-xsi3-IxKyRGolXg75ti8noTn)
 
-Parent record: [[Cerebrum/Areas/Chiron/Chiron.md|Chiron]]. This note is a read-only pointer.
+Parent record: [[Areas/Chiron/Chiron.md|Chiron]]. This note is a read-only pointer.

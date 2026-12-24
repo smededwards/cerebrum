@@ -12,7 +12,7 @@ gdrive_id: "11BYDQxKGx0qeArkf1FBxeCYuC4wJhjK_"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Protocols/Samsara"
 source: gdrive
-parent_record: "[[Cerebrum/Protocols/Samsara/Samsara|Samsara]]"
+parent_record: "[[Protocols/Samsara/Samsara|Samsara]]"
 directory_owner: "samsara"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/11BYDQxKGx0qeArkf1FBxeCYuC4wJhjK_"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/11BYDQxKGx0qeArkf1FBxeCYuC
 
 [Open Samsara Drive folder](https://drive.google.com/drive/folders/11BYDQxKGx0qeArkf1FBxeCYuC4wJhjK_)
 
-Parent record: [[Cerebrum/Protocols/Samsara/Samsara|Samsara]]. This note is a read-only pointer.
+Parent record: [[Protocols/Samsara/Samsara|Samsara]]. This note is a read-only pointer.

@@ -12,7 +12,7 @@ gdrive_id: "1LkVG7z14bxpiZkthwAwiGoGRPaOm-boa"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Artemis"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Artemis/Artemis|Artemis]]"
+parent_record: "[[Projects/Artemis/Artemis|Artemis]]"
 directory_owner: "artemis"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1LkVG7z14bxpiZkthwAwiGoGRPaOm-boa"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Artemis Drive folder](https://drive.google.com/drive/folders/1LkVG7z14bxpiZkthwAwiGoGRPaOm-boa)
 
-Parent record: [[Cerebrum/Projects/Artemis/Artemis|Artemis]]. This note is a read-only pointer.
+Parent record: [[Projects/Artemis/Artemis|Artemis]]. This note is a read-only pointer.

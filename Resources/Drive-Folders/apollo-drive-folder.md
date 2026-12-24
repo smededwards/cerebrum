@@ -12,7 +12,7 @@ gdrive_id: "1omNLjgz4_MpUBrmhtoUq8ZKZo0eI1rrQ"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Areas/Apollo"
 source: gdrive
-parent_record: "[[Cerebrum/Areas/Apollo/Apollo|Apollo]]"
+parent_record: "[[Areas/Apollo/Apollo|Apollo]]"
 directory_owner: "apollo"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1omNLjgz4_MpUBrmhtoUq8ZKZo0eI1rrQ"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/1omNLjgz4_MpUBrmhtoUq8ZKZo
 
 [Open Apollo Drive folder](https://drive.google.com/drive/folders/1omNLjgz4_MpUBrmhtoUq8ZKZo0eI1rrQ)
 
-Parent record: [[Cerebrum/Areas/Apollo/Apollo|Apollo]]. This note is a read-only pointer.
+Parent record: [[Areas/Apollo/Apollo|Apollo]]. This note is a read-only pointer.

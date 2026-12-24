@@ -12,7 +12,7 @@ gdrive_id: "10NlKoN7xDgxnkyTyPufZZTc06GWAtuAb"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Protocols/Lucian"
 source: gdrive
-parent_record: "[[Cerebrum/Protocols/Lucian/Lucian|Lucian]]"
+parent_record: "[[Protocols/Lucian/Lucian|Lucian]]"
 directory_owner: "lucian"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/10NlKoN7xDgxnkyTyPufZZTc06GWAtuAb"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/10NlKoN7xDgxnkyTyPufZZTc06
 
 [Open Lucian Drive folder](https://drive.google.com/drive/folders/10NlKoN7xDgxnkyTyPufZZTc06GWAtuAb)
 
-Parent record: [[Cerebrum/Protocols/Lucian/Lucian|Lucian]]. This note is a read-only pointer.
+Parent record: [[Protocols/Lucian/Lucian|Lucian]]. This note is a read-only pointer.
