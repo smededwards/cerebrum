@@ -4,7 +4,7 @@
 
 ## Drive Review
 
-Checked 2026-12-23. The Drive folder is currently empty.
+Checked 2026-12-24. The Lulu Book Creation Guide is linked in Drive Files.
 
 ## Locations
 

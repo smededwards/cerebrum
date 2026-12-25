@@ -4,7 +4,7 @@
 
 ## Drive Review
 
-Checked 2026-12-23. The Drive folder contains the Libra Area folder and no direct files.
+Checked 2026-12-24. The Drive folder contains the Libra Area folder and the WordPress VIP courses to take sheet.
 
 ## Locations
 
