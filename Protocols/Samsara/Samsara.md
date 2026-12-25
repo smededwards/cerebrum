@@ -16,4 +16,8 @@ review_date: null
 ---
 # Samsara
 
-See [[Directory]] for related locations and selected source files.
+[[Protocols/Samsara/Directory|Locations and source files]]
+
+## Sources
+
+- [[Resources/Drive-Folders/samsara-drive-folder|Samsara Drive folder]]
