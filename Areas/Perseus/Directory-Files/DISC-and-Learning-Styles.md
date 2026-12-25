@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://drive.google.com/file/d/1takdy5W3I-4iMFtq9p2OiQFsc8eVwv75/view)
 
-Drive location: `Cerebrum/Areas/Perseus/Personality Tests`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Areas/Perseus/Personality Tests`.
