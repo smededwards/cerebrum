@@ -16,7 +16,7 @@ review_date: 2026-12-30
 ---
 # Chiron
 
-See [[Directory]] for related locations and selected source files.
+[[Areas/Chiron/Directory|Locations and source files]]
 
 ## Responsibility
 
@@ -24,12 +24,16 @@ Chiron is the ongoing home for managing and understanding working life. It can h
 
 ## Name
 
-Chiron was a wise centaur and teacher in Greek mythology. The name reflects the Area's focus on professional learning and development.
+Chiron was a wise centaur and teacher in Greek mythology.
 
 ## Boundary
 
-Use [[../../Projects/Artemis/Artemis|Artemis]] for active job hunting, opportunity reviews, applications and their follow-ups. Chiron holds the broader career context that remains useful between job searches.
+Use [[Projects/Artemis/Artemis|Artemis]] for active job hunting, opportunity reviews, applications and their follow-ups. Chiron holds the broader career context that remains useful between job searches.
 
 ## Starting Point
 
 Identify the career information and recurring responsibilities that will be useful to keep together here. Add more structure as those needs become clear.
+
+## Sources
+
+- [[Resources/Drive-Folders/chiron-drive-folder|Chiron Drive folder]]

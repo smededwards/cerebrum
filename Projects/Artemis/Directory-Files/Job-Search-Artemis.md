@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://docs.google.com/spreadsheets/d/168TUEYmdTui_vDWlwK2nTKJS5GYzggxi_nTjCTTPSDg/edit)
 
-Drive location: `Cerebrum/Projects/Artemis`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Projects/Artemis`.

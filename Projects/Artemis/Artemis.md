@@ -16,11 +16,11 @@ review_date: null
 ---
 # Artemis
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Artemis/Directory|Locations and source files]]
 
 ## Name
 
-Artemis is the Greek goddess associated with hunting, wild places and the moon. The name reflects the project's role in a deliberate search for a professional opportunity.
+Artemis is the Greek goddess associated with hunting, wild places and the moon.
 
 ## Desired Outcome
 
@@ -56,4 +56,4 @@ Use the [Artemis Job Search sheet](https://docs.google.com/spreadsheets/d/168TUE
 
 ## Sources
 
-Detailed records are in the [[Cerebrum/Resources/Drive-Folders/artemis-drive-folder|Artemis Drive folder]].
+Detailed records are in the [[Resources/Drive-Folders/artemis-drive-folder|Artemis Drive folder]].
