@@ -16,7 +16,7 @@ review_date: null
 ---
 # Obel
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Obel/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,12 @@ Obel covers a portfolio theme and related presentation work.
 
 ## Name
 
-Obel is the chosen name for this portfolio theme project. It has no assigned historical meaning; its practical meaning comes from the visual and presentation work it contains.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+No historical meaning is recorded for the name Obel.
 
 ## Developer Status
 
 The theme is in `/Users/smededwards/Developer/portfolio/obel`. Its current package release is `0.5.1`. The local branch `feat/performance-image-priority` is one commit ahead of `origin/dev`; the working tree was clean on 19 December 2026.
+
+## Sources
+
+- [[Resources/Drive-Folders/obel-drive-folder|Obel Drive folder]]

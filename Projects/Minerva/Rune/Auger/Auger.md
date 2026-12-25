@@ -16,7 +16,7 @@ review_date: null
 ---
 # Auger
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Rune/Auger/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,12 @@ Auger supports the block-editor customisations that sit within Rune.
 
 ## Name
 
-An auger is a tool used for boring or drilling holes. The name suggests the deeper, more targeted customisations within Rune.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+An auger is a tool used for boring or drilling holes.
 
 ## Developer Status
 
 No separate Auger repository or Auger component was found in `/Users/smededwards/Developer/portfolio/rune`. Rune currently documents a distinct feature called Augur. Keep the names separate until it is clear whether Auger is planned or refers to work already in Rune.
+
+## Sources
+
+- [[Resources/Drive-Folders/auger-drive-folder|Auger Drive folder]]

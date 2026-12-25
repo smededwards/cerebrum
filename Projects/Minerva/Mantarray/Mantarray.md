@@ -16,7 +16,7 @@ review_date: null
 ---
 # Mantarray
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Mantarray/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,12 @@ Mantarray covers freelance web development.
 
 ## Name
 
-Mantarray is the chosen project spelling and has no established meaning assigned to it. The name evokes a manta ray while keeping the project distinct within the freelance web development work.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+Mantarray is the chosen project spelling and has no established meaning assigned to it.
 
 ## Developer Status
 
 Mantarray appears as a portfolio content entry at `/Users/smededwards/Developer/portfolio/.content/projects/mantarray/mantarray.md`. No separate implementation repository or Developer project folder was found, so no release version is assigned.
+
+## Sources
+
+- [[Resources/Drive-Folders/mantarray-drive-folder|Mantarray Drive folder]]

@@ -16,7 +16,7 @@ review_date: null
 ---
 # Sinora
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Sinora/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,15 +24,7 @@ Sinora is an application under active development.
 
 ## Name
 
-Sinora is the chosen name for this application. It has no assigned historical meaning; its meaning remains open while the product takes shape.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+No historical meaning is recorded for the name Sinora.
 
 ## Developer Status
 
@@ -41,3 +33,5 @@ Sinora is in `/Users/smededwards/Developer/sinora`. Its milestone table marks `v
 ## Sources
 
 - [[Projects/Minerva/Sinora/Feeds|Feed list]]
+
+- [[Resources/Drive-Folders/sinora-drive-folder|Sinora Drive folder]]
