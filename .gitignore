@@ -8,3 +8,9 @@
 
 ## Exclude Visual Studio Code Settings
 .vscode
+
+## Exclude Images
+*.heic
+*.jpg
+*.jpeg
+*.png
