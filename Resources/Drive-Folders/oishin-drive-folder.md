@@ -12,7 +12,7 @@ gdrive_id: "1-_zyV2S3EpZQov9Bh83Hx25vM8HIvLwj"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Minerva/Oishin"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Minerva/Oishin/Oishin|Oishin]]"
+parent_record: "[[Projects/Minerva/Oishin/Oishin|Oishin]]"
 directory_owner: "oishin"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1-_zyV2S3EpZQov9Bh83Hx25vM8HIvLwj"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Oishin Drive folder](https://drive.google.com/drive/folders/1-_zyV2S3EpZQov9Bh83Hx25vM8HIvLwj)
 
-Parent record: [[Cerebrum/Projects/Minerva/Oishin/Oishin|Oishin]]. This note is a read-only pointer.
+Parent record: [[Projects/Minerva/Oishin/Oishin|Oishin]]. This note is a read-only pointer.

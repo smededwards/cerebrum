@@ -7,7 +7,7 @@
 ## Start Here
 
 - [Dashboard](Dashboard.md) shows current attention across Projects and Areas.
-- [Projects](Projects/Projects.md), [Areas](Areas/Areas.md), and [Resources](Resources/Resources.md) provide the main catalogues.
+- [Projects](Projects/Projects.md), [Areas](Areas/Areas.md), [Protocols](Protocols/Protocols.md), [Systems](Systems/Systems.md), and [Resources](Resources/Resources.md) provide the main catalogues.
 
 ## Purpose
 
@@ -25,7 +25,7 @@ Corrected against the current vault tree, local Developer folders, live Drive fo
 
 | Name | Type | Canonical note | Developer | Drive path | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Athena | System | [Systems/Athena.md](Systems/Athena.md) | `~/Developer/athena` | N/A | No Drive Systems folder |
+| Athena | System | [Systems/Athena/Athena.md](Systems/Athena/Athena.md) | `~/Developer/athena` | N/A | No Drive Systems folder |
 | Cerebrum | System | [Cerebrum.md](Cerebrum.md) | `N/A` | N/A | No local clone verified |
 | Apollo | Area | [Areas/Apollo/Apollo.md](Areas/Apollo/Apollo.md) | `N/A` | `Cerebrum/Areas/Apollo` | Drive verified |
 | Chiron | Area | [Areas/Chiron/Chiron.md](Areas/Chiron/Chiron.md) | `N/A` | `Cerebrum/Areas/Chiron` | Drive folder created and verified |

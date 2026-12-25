@@ -12,7 +12,7 @@ gdrive_id: "1i-oE90dinN3J3wr08z2ARFHsZ7xndt6Y"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Minerva/Rosetta"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Minerva/Rosetta/Rosetta.md|Rosetta]]"
+parent_record: "[[Projects/Minerva/Rosetta/Rosetta.md|Rosetta]]"
 directory_owner: "rosetta"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1i-oE90dinN3J3wr08z2ARFHsZ7xndt6Y"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Rosetta Drive folder](https://drive.google.com/drive/folders/1i-oE90dinN3J3wr08z2ARFHsZ7xndt6Y)
 
-Parent record: [[Cerebrum/Projects/Minerva/Rosetta/Rosetta.md|Rosetta]]. This note is a read-only pointer.
+Parent record: [[Projects/Minerva/Rosetta/Rosetta.md|Rosetta]]. This note is a read-only pointer.

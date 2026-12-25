@@ -12,7 +12,7 @@ gdrive_id: "1iSSo3dMaER66B-TqLUGT2Pe19Ck6l9ls"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Areas/Zeno"
 source: gdrive
-parent_record: "[[Cerebrum/Areas/Zeno/Zeno|Zeno]]"
+parent_record: "[[Areas/Zeno/Zeno|Zeno]]"
 directory_owner: "zeno"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1iSSo3dMaER66B-TqLUGT2Pe19Ck6l9ls"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/1iSSo3dMaER66B-TqLUGT2Pe19
 
 [Open Zeno Drive folder](https://drive.google.com/drive/folders/1iSSo3dMaER66B-TqLUGT2Pe19Ck6l9ls)
 
-Parent record: [[Cerebrum/Areas/Zeno/Zeno|Zeno]]. This note is a read-only pointer.
+Parent record: [[Areas/Zeno/Zeno|Zeno]]. This note is a read-only pointer.

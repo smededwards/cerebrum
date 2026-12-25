@@ -12,7 +12,7 @@ gdrive_id: "1bxC3a9TUouy5o1ehSZte3dtRqu02YNzs"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Minerva/Sinora"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Minerva/Sinora/Sinora|Sinora]]"
+parent_record: "[[Projects/Minerva/Sinora/Sinora|Sinora]]"
 directory_owner: "sinora"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1bxC3a9TUouy5o1ehSZte3dtRqu02YNzs"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Sinora Drive folder](https://drive.google.com/drive/folders/1bxC3a9TUouy5o1ehSZte3dtRqu02YNzs)
 
-Parent record: [[Cerebrum/Projects/Minerva/Sinora/Sinora|Sinora]]. This note is a read-only pointer.
+Parent record: [[Projects/Minerva/Sinora/Sinora|Sinora]]. This note is a read-only pointer.

@@ -7,18 +7,18 @@ Use this Dashboard to review current Projects and Areas. Confirm actions and dat
 
 ## Attention Board
 
-![[Cerebrum/Bases/Attention.base#Attention Board]]
+![[Bases/Attention.base#Attention Board]]
 
 ## Deadlines Within Seven Days
 
-![[Cerebrum/Bases/Attention.base#Deadlines]]
+![[Bases/Attention.base#Deadlines]]
 
 ## Reviews Due
 
-![[Cerebrum/Bases/Attention.base#Reviews Due]]
+![[Bases/Attention.base#Reviews Due]]
 
 ## Needs Metadata
 
-![[Cerebrum/Bases/Attention.base#Needs Metadata]]
+![[Bases/Attention.base#Needs Metadata]]
 
-[Projects](Projects/Projects.md) · [Areas](Areas/Areas.md) · [Resources](Resources/Resources.md)
+[Projects](Projects/Projects.md) · [Areas](Areas/Areas.md) · [Resources](Resources/Resources.md) · [Protocols](Protocols/Protocols.md) · [Systems](Systems/Systems.md)

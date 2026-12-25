@@ -12,7 +12,7 @@ gdrive_id: "12Uhu4haDG7jSpI1JflftfbkL-RWiRJLT"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Protocols/Janus"
 source: gdrive
-parent_record: "[[Cerebrum/Protocols/Janus/Janus|Janus]]"
+parent_record: "[[Protocols/Janus/Janus|Janus]]"
 directory_owner: "janus"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/12Uhu4haDG7jSpI1JflftfbkL-RWiRJLT"
@@ -21,4 +21,4 @@ external_url: "https://drive.google.com/drive/folders/12Uhu4haDG7jSpI1JflftfbkL-
 
 [Open Janus Drive folder](https://drive.google.com/drive/folders/12Uhu4haDG7jSpI1JflftfbkL-RWiRJLT)
 
-Parent record: [[Cerebrum/Protocols/Janus/Janus|Janus]]. This note is a read-only pointer.
+Parent record: [[Protocols/Janus/Janus|Janus]]. This note is a read-only pointer.

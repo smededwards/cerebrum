@@ -12,7 +12,7 @@ gdrive_id: "1CF_ycBuEMQRTtmyp2YMsce_9VeBACFvM"
 mime_type: application/vnd.google-apps.folder
 gdrive_path: "Cerebrum/Projects/Minerva/Rune"
 source: gdrive
-parent_record: "[[Cerebrum/Projects/Minerva/Rune/Rune|Rune]]"
+parent_record: "[[Projects/Minerva/Rune/Rune|Rune]]"
 directory_owner: "rune"
 service: "Google Drive"
 external_url: "https://drive.google.com/drive/folders/1CF_ycBuEMQRTtmyp2YMsce_9VeBACFvM"
@@ -22,4 +22,4 @@ last_verified: "2026-12-23"
 
 [Open Rune Drive folder](https://drive.google.com/drive/folders/1CF_ycBuEMQRTtmyp2YMsce_9VeBACFvM)
 
-Parent record: [[Cerebrum/Projects/Minerva/Rune/Rune|Rune]]. This note is a read-only pointer.
+Parent record: [[Projects/Minerva/Rune/Rune|Rune]]. This note is a read-only pointer.
