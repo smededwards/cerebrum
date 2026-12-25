@@ -16,7 +16,7 @@ review_date: null
 ---
 # Aeon
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Aeon/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,16 @@ Aeon supports portfolio functionality and plugin customisations.
 
 ## Name
 
-An aeon is an immensely long period of time or an age. The name reflects portfolio functionality that develops over time and supports the wider system.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+An aeon is an immensely long period of time or an age.
 
 ## Developer Status
 
-The implementation is in `/Users/smededwards/Developer/portfolio/aeon`. The current package release is `0.5.1`. Flux is implemented inside Aeon at `flux/` and is released with Aeon; no separate Flux checkout was found. The local checkout was clean on `chore/sync-main-into-dev` on 19 December 2026. No next feature was identified in the source, so `next_action` is empty.
+The implementation is in `/Users/smededwards/Developer/portfolio/aeon`. The current package release is `0.5.1`. Flux is implemented inside Aeon at `flux/` and is released with Aeon; no separate Flux checkout was found. The local checkout was clean on `chore/sync-main-into-dev` on 19 December 2026. No next feature was identified in the source.
+
+## Sources
+
+- [[Resources/Drive-Folders/aeon-drive-folder|Aeon Drive folder]]
+
+## Related Records
+
+- [[Projects/Minerva/Aeon/Flux/Flux|Flux]]
