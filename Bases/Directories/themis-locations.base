@@ -2,6 +2,7 @@ filters:
   and:
     - file.ext == "md"
     - file.basename.lower() != "readme"
+    - note.type != "directory-file"
     - note.directory_owner == "themis"
 properties:
   file.name:
