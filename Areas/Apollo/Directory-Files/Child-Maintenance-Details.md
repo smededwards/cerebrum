@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://docs.google.com/document/d/1l7CbMPr7MfPG4otfE6B2LIo6Y5is8vU7FIOwISWmV6o/edit)
 
-Drive location: `Cerebrum/Areas/Apollo`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Areas/Apollo`.

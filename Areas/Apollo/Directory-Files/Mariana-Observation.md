@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://docs.google.com/document/d/1nH7sIGCRM5SepYGURxADFA3HxSE5g1wFL2RA3GRJvSA/edit)
 
-Drive location: `Cerebrum/Areas/Apollo/Nursery`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Areas/Apollo/Nursery`.

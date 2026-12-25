@@ -11,4 +11,4 @@ last_verified: "2026-12-23"
 
 Source: [Open in Google Drive](https://drive.google.com/file/d/1h69lp6S2OT5qpNgfpoMenGHqFuF-YlK-/view)
 
-Drive location: `Cerebrum/Projects/Medusa/Child Arrangements Order/DRA`. This note links to the original file; it does not copy its contents.
+Drive location: `Cerebrum/Projects/Medusa/Child Arrangements Order/DRA`.

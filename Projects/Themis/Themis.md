@@ -16,7 +16,7 @@ review_date: null
 ---
 # Themis
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Themis/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,7 +24,7 @@ Themis is the standalone Project for the child-arrangements order, final-hearing
 
 ## Name
 
-Themis represents law and order in Greek mythology, fitting a Project centred on a court order and its implementation.
+Themis represents law and order in Greek mythology.
 
 ## Current Focus
 
@@ -32,9 +32,13 @@ The current evidence, status, uncertainties and source links are in [[Current-Pr
 
 ## Related Records
 
-- [[../../Areas/Apollo/Apollo|Apollo]] holds ongoing family relationships and responsibilities.
-- [[../Medusa/Medusa|Medusa]] holds divorce and broader court records.
+- [[Areas/Apollo/Apollo|Apollo]] holds ongoing family relationships and responsibilities.
+- [[Projects/Medusa/Medusa|Medusa]] holds divorce and broader court records.
 
 ## Records
 
 The [Child Arrangements Current Process sheet](https://docs.google.com/spreadsheets/d/1IP26S55RzVmIJEVn0hCZgYEChTmhY1_D4YqrOXWpqGI/edit?usp=drivesdk) mirrors the verified status and next actions. Detailed case documents remain in their source systems and are linked from [[Current-Process]].
+
+## Sources
+
+- [[Resources/Drive-Folders/themis-drive-folder|Themis Drive folder]]
