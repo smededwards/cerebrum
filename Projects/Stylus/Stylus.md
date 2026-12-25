@@ -16,7 +16,7 @@ review_date: null
 ---
 # Stylus
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Stylus/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,14 +24,15 @@ Stylus covers writing and poetry work.
 
 ## Name
 
-A stylus is a writing instrument. The name reflects a space for writing, poetry and related creative work.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+A stylus is a writing instrument.
 
 Absent Light remains outside this vault until it can be moved over properly.
+
+## Sources
+
+- [[Resources/Drive-Folders/stylus-drive-folder|Stylus Drive folder]]
+
+## Related Writing
+
+- [[Projects/Stylus/Poetry/Poetry|Poetry]]
+- [[Projects/Stylus/Other/Other|Other writing]]

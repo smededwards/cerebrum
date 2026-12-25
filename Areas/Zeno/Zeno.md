@@ -16,7 +16,7 @@ review_date: 2026-12-26
 ---
 # Zeno
 
-See [[Directory]] for related locations and selected source files.
+[[Areas/Zeno/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,7 +24,7 @@ Zeno is the ongoing education Area for developing knowledge and practical abilit
 
 ## Name
 
-Zeno refers to Zeno of Citium, the ancient Greek philosopher associated with founding Stoicism. The name reflects an education Area built around deliberate practice, reflection and steady progress.
+Zeno refers to Zeno of Citium, the ancient Greek philosopher associated with founding Stoicism.
 
 ## Learning Areas
 
@@ -47,3 +47,11 @@ Zeno's structure will grow as subject-specific learning needs emerge.
 ## Next Action
 
 Choose one subject and set a small practice goal.
+
+## Sources
+
+- [[Resources/Drive-Folders/zeno-drive-folder|Zeno Drive folder]]
+
+## Related Records
+
+- [[Areas/Zeno/Libra/Libra|Libra]]
