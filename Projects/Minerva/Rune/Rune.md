@@ -16,7 +16,7 @@ review_date: null
 ---
 # Rune
 
-See [[Directory]] for related locations and selected source files.
+[[Projects/Minerva/Rune/Directory|Locations and source files]]
 
 ## Role
 
@@ -24,16 +24,16 @@ Rune covers portfolio block-editor customisations.
 
 ## Name
 
-A rune is a letter or symbol from an early Germanic writing system, and the word can also suggest a hidden or magical inscription. The name reflects the small symbols and structures that extend the portfolio editor.
-
-## Expanding This Project
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+A rune is a letter or symbol from an early Germanic writing system, and the word can also suggest a hidden or magical inscription.
 
 ## Developer Status
 
 Rune is in `/Users/smededwards/Developer/portfolio/rune`. Its package reports `0.3.1`; the Portfolio Composer manifest requires `~0.4.1`. The local branch is `refactor/scss-nesting-pseudo-elements`; its working tree was clean on 19 December 2026. Rune's README documents an `Augur` feature; no `Auger` code component was found in this repository.
+
+## Sources
+
+- [[Resources/Drive-Folders/rune-drive-folder|Rune Drive folder]]
+
+## Related Records
+
+- [[Projects/Minerva/Rune/Auger/Auger|Auger]]
