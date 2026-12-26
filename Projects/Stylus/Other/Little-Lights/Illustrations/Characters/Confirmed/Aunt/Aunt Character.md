@@ -13,7 +13,9 @@ aliases:
 scenes:
   - "[[Projects/Stylus/Other/Little-Lights/Illustrations/Characters/Scenes/09-aunt-and-cousins.png]]"
 ---
-## Aunt Jen
+# Aunt Jen
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 The twins' aunt and the father's sister.
 

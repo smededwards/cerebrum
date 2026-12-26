@@ -13,7 +13,9 @@ aliases:
 scenes:
   - "[[Projects/Stylus/Other/Little-Lights/Illustrations/Characters/Scenes/10-father-and-twins.png]]"
 ---
-## José
+# José
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 One of the twins. His light is pastel blue.
 

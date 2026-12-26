@@ -11,7 +11,9 @@ tags:
 scenes:
   - "[[Projects/Stylus/Other/Little-Lights/Illustrations/Characters/Scenes/10-father-and-twins.png]]"
 ---
-## Mariana
+# Mariana
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 One of the twins. Her light is pastel pink.
 

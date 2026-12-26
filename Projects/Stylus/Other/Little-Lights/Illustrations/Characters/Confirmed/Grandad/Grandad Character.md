@@ -9,7 +9,9 @@ last_updated: 2026-12-25
 tags:
   - little-lights/character
 ---
-## Grandad
+# Grandad
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 The twins' grandad.
 

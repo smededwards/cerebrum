@@ -11,7 +11,9 @@ tags:
 scenes:
   - "[[Projects/Stylus/Other/Little-Lights/Illustrations/Characters/Scenes/09-aunt-and-cousins.png]]"
 ---
-## Erin
+# Erin
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 The older cousin.
 

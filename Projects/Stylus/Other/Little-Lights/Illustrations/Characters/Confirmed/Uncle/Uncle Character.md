@@ -9,7 +9,9 @@ last_updated: 2026-12-25
 tags:
   - little-lights/character
 ---
-## Uncle
+# Uncle
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 The twins' uncle.
 
