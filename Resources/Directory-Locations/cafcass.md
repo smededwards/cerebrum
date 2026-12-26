@@ -2,6 +2,7 @@
 title: "Cafcass"
 type: directory-location
 directory_owner: "medusa"
+parent_record: "[[Projects/Medusa/Medusa|Medusa]]"
 service: "Google Drive folder"
 external_url: "https://drive.google.com/drive/folders/1tv4lGPT2YQ7xH3d43TFudP4sRZP8AWOC"
 gdrive_path: "Cerebrum/Projects/Medusa/Cafcass"

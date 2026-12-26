@@ -2,6 +2,7 @@
 title: "Accolade Call Log Screenshot - 21 August to 2 October 2026"
 type: directory-file
 directory_owner: "themis"
+parent_record: "[[Projects/Themis/Themis|Themis]]"
 external_service: "Google Drive - Image"
 external_url: "https://drive.google.com/file/d/18BSesamdttIWsOsUTkaqWVoaPc2NupMn/view"
 drive_path: "Cerebrum/Projects/Medusa/Child Arrangements Order/DRA"

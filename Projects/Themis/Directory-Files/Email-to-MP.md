@@ -2,6 +2,7 @@
 title: "Email to MP"
 type: directory-file
 directory_owner: "themis"
+parent_record: "[[Projects/Themis/Themis|Themis]]"
 external_service: "Google Drive - Google Docs"
 external_url: "https://docs.google.com/document/d/1Hu1v-pwt-AxpUctZmLDVRu1a4lvgh10Ywe2HsmrGE5E/edit"
 drive_path: "Cerebrum/Projects/Medusa/Cafcass"

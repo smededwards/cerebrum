@@ -4,9 +4,9 @@ aliases:
   - themis
 type: project
 created: "2026-12-23"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 status: active
-intention: "Themis tracks the child-arrangements order process, final-hearing preparation and the required follow-up until the arrangements move into ongoing family life."
+intention: "Manage the child arrangements court process, including hearing preparation, contact-centre coordination and follow-ups. Once court-related work is complete, ongoing family responsibilities belong in Apollo."
 tags:
   - project/themis
 priority: high
@@ -20,7 +20,7 @@ review_date: null
 
 ## Role
 
-Themis is the standalone Project for the child-arrangements order, final-hearing preparation and the steps needed to put the resulting arrangements in place. This includes all contact-centre work: referrals, provider and solicitor coordination, fees, availability, waiting lists, preparation and visit logistics. Once the court process and contact-centre setup have concluded, ongoing family relationships and arrangements belong in Apollo.
+Manage the child arrangements court process, including hearing preparation, contact-centre coordination and follow-ups. Once court-related work is complete, ongoing family responsibilities belong in Apollo.
 
 ## Name
 

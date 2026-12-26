@@ -2,6 +2,7 @@
 title: "Call Transcript - Amna Raza DOCX copy"
 type: directory-file
 directory_owner: "themis"
+parent_record: "[[Projects/Themis/Themis|Themis]]"
 external_service: "Google Drive - DOCX"
 external_url: "https://drive.google.com/file/d/1vEJoEj5Peruf07cYdiy5l0WPjFTuGlvh/view"
 drive_path: "Cerebrum/Projects/Medusa/Cafcass"
