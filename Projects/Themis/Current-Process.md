@@ -1,4 +1,14 @@
+---
+title: Child Arrangements Current Process
+type: project-plan
+parent_record: '[[Projects/Themis/Themis|Themis]]'
+status: active
+tags:
+- project/themis
+---
 # Current Process
+
+[[Projects/Themis/Themis|Themis]]
 
 ## Current Process (Checked 2026-12-21)
 
@@ -31,4 +41,4 @@
 
 ## Records
 
-The [Child Arrangements Current Process sheet](https://docs.google.com/spreadsheets/d/1IP26S55RzVmIJEVn0hCZgYEChTmhY1_D4YqrOXWpqGI/edit?usp=drivesdk) mirrors the verified status and next actions above. Detailed case material is stored in this folder and its linked source systems. Check current correspondence and the sealed order before treating a step, fee, or date as current.
+The [Child Arrangements Current Process sheet](https://docs.google.com/spreadsheets/d/1IP26S55RzVmIJEVn0hCZgYEChTmhY1_D4YqrOXWpqGI/edit?usp=drivesdk) mirrors the verified status and next actions above. [[Projects/Medusa/Medusa|Medusa]] holds the broader court records. Detailed case material remains in the linked source systems. Check current correspondence and the sealed order before treating a step, fee, or date as current.

@@ -2,6 +2,7 @@
 title: "Mariana Observation"
 type: directory-file
 directory_owner: "apollo"
+parent_record: "[[Areas/Apollo/Apollo|Apollo]]"
 external_service: "Google Drive - Google Docs"
 external_url: "https://docs.google.com/document/d/1nH7sIGCRM5SepYGURxADFA3HxSE5g1wFL2RA3GRJvSA/edit"
 drive_path: "Cerebrum/Areas/Apollo/Nursery"

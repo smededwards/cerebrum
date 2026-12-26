@@ -2,6 +2,7 @@
 title: "Request For Information - Family Court Proceedings"
 type: directory-file
 directory_owner: "medusa"
+parent_record: "[[Projects/Medusa/Medusa|Medusa]]"
 external_service: "Google Drive - Google Docs"
 external_url: "https://docs.google.com/document/d/1HGb3ufShokSanvfhfOGRGB3g0Uqe0bBfDLFt0VqkaFA/edit"
 drive_path: "Cerebrum/Projects/Medusa"

@@ -2,6 +2,7 @@
 title: "ML Birth Certificate"
 type: directory-file
 directory_owner: "apollo"
+parent_record: "[[Areas/Apollo/Apollo|Apollo]]"
 external_service: "Google Drive - PDF"
 external_url: "https://drive.google.com/file/d/1JDTooZZqCyeKKYHE9JqzOghrt2Ikx1ON/view"
 drive_path: "Cerebrum/Areas/Apollo"

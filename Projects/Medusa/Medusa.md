@@ -4,9 +4,9 @@ aliases:
   - medusa
 type: project
 created: "2026-12-19"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 status: active
-intention: "Medusa holds divorce and broader court records. The child-arrangements order and final-hearing process are tracked separately in Themis."
+intention: "Archive divorce records and relevant future legal, financial and administrative matters involving your ex-wife. Track decisions and outstanding actions. Child arrangements belong in Themis."
 tags:
     - project/medusa
 priority: medium
@@ -20,7 +20,7 @@ review_date: null
 
 ## Role
 
-Medusa holds divorce and broader court records. The child-arrangements order and final-hearing process are tracked in [[Projects/Themis/Themis|Themis]]. Apollo covers ongoing family relationships and responsibilities.
+Archive divorce records and relevant future legal, financial and administrative matters involving your ex-wife. Track decisions and outstanding actions. Child arrangements belong in Themis.
 
 ## Name
 
