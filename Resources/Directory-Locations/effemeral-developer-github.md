@@ -2,6 +2,7 @@
 title: "Effemeral Developer and GitHub"
 type: directory-location
 directory_owner: "effemeral"
+parent_record: "[[Projects/Minerva/Effemeral/Effemeral|Effemeral]]"
 service: "Developer and GitHub"
 external_url: "https://github.com/smededwards/effemeral.fm"
 path: "~/Developer/effemeral/effemeral.fm"

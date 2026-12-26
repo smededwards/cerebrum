@@ -3,10 +3,11 @@ title: "Sinora"
 aliases:
   - sinora
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Sinora is an application under active development."
+intention: "Collect RSS and Atom feeds, organise articles and read them on the web and Pixel phone, with control over sources and reading progress."
 tags:
   - project/sinora
 priority: medium
@@ -20,11 +21,7 @@ review_date: null
 
 ## Role
 
-Sinora is an application under active development.
-
-## Name
-
-No historical meaning is recorded for the name Sinora.
+Collect RSS and Atom feeds, organise articles and read them on the web and Pixel phone, with control over sources and reading progress.
 
 ## Developer Status
 

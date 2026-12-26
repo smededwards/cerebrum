@@ -2,6 +2,7 @@
 title: "Rune Developer and GitHub"
 type: directory-location
 directory_owner: "rune"
+parent_record: "[[Projects/Minerva/Rune/Rune|Rune]]"
 service: "Developer and GitHub"
 external_url: "https://github.com/smededwards/rune"
 path: "~/Developer/portfolio/rune"

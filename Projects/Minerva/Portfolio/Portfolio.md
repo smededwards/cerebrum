@@ -4,10 +4,11 @@ aliases:
   - portfolio
   - smededwards
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Portfolio covers overall portfolio work."
+intention: "Present professional development experience, skills and projects online to support job searches and freelance work. Use the site to test Aeon, Obel and Rune in practice."
 tags:
   - project/portfolio
 priority: medium
@@ -21,7 +22,7 @@ review_date: null
 
 ## Role
 
-Portfolio covers overall portfolio work.
+Present professional development experience, skills and projects online to support job searches and freelance work. Use the site to test Aeon, Obel and Rune in practice.
 
 ## Name
 
@@ -29,8 +30,8 @@ Portfolio comes from the Italian idea of a case or holder for sheets or document
 
 ## Related Projects
 
-- [[Projects/Minerva/Aeon/Aeon|Aeon]] / [[Projects/Minerva/Aeon/Flux/Flux|Flux]] - portfolio functionality and plugin customisations.
-- [[Projects/Minerva/Rune/Rune|Rune]] / [[Projects/Minerva/Rune/Auger/Auger|Auger]] - portfolio block-editor customisations.
+- [[Projects/Minerva/Aeon/Aeon|Aeon]] / [[Projects/Minerva/Aeon/Flux/Flux Feature|Flux]] - portfolio functionality and plugin customisations.
+- [[Projects/Minerva/Rune/Rune|Rune]] / [[Projects/Minerva/Rune/Augur/Augur Feature|Augur]] - portfolio block-editor customisations.
 - [[Projects/Minerva/Obel/Obel|Obel]] - portfolio theme.
 - [[Areas/Zeno/Libra/Libra|Libra]] - ongoing reading and book-collection Area.
 

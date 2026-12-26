@@ -3,10 +3,11 @@ title: "Aeon"
 aliases:
   - aeon
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Aeon supports portfolio functionality and plugin customisations."
+intention: "Provide reusable WordPress functionality, including SEO, forms, content management and environment synchronisation through Flux. Keep visual presentation in Obel and block-editor customisations in Rune."
 tags:
   - project/aeon
 priority: medium
@@ -20,7 +21,7 @@ review_date: null
 
 ## Role
 
-Aeon supports portfolio functionality and plugin customisations.
+Provide reusable WordPress functionality, including SEO, forms, content management and environment synchronisation through Flux. Keep visual presentation in Obel and block-editor customisations in Rune.
 
 ## Name
 
@@ -36,4 +37,4 @@ The implementation is in `/Users/smededwards/Developer/portfolio/aeon`. The curr
 
 ## Related Records
 
-- [[Projects/Minerva/Aeon/Flux/Flux|Flux]]
+- [[Projects/Minerva/Aeon/Flux/Flux Feature|Flux]]

@@ -3,10 +3,11 @@ title: "Effemeral"
 aliases:
   - effemeral
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Effemeral covers a Spotify and Last.fm music organiser."
+intention: "Organise personal music discovery around full albums. Use listening history to explore and revisit music, and curate playlists with recommendations and sync under your control."
 tags:
   - project/effemeral
 priority: medium
@@ -20,11 +21,7 @@ review_date: null
 
 ## Role
 
-Effemeral covers a Spotify and Last.fm music organiser.
-
-## Name
-
-No standard etymology is recorded for Effemeral.
+Organise personal music discovery around full albums. Use listening history to explore and revisit music, and curate playlists with recommendations and sync under your control.
 
 ## Developer Status
 

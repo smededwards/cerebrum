@@ -2,6 +2,7 @@
 title: "Auger Project Folder"
 type: directory-location
 directory_owner: "rune"
+parent_record: "[[Projects/Minerva/Rune/Rune|Rune]]"
 service: "Google Drive folder"
 external_url: "https://drive.google.com/drive/folders/1XMin4SpG3HlgfBaUlh6pRsp3ivh6shH0"
 gdrive_path: "Cerebrum/Projects/Minerva/Rune/Auger"

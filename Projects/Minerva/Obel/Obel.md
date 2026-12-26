@@ -3,10 +3,11 @@ title: "Obel"
 aliases:
   - obel
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Obel covers a portfolio theme and related presentation work."
+intention: "Provide the visual design, styling, layouts and templates for a WordPress block theme. Build it for Portfolio first while developing it for reuse on future sites."
 tags:
   - project/obel
 priority: medium
@@ -20,11 +21,7 @@ review_date: null
 
 ## Role
 
-Obel covers a portfolio theme and related presentation work.
-
-## Name
-
-No historical meaning is recorded for the name Obel.
+Provide the visual design, styling, layouts and templates for a WordPress block theme. Build it for Portfolio first while developing it for reuse on future sites.
 
 ## Developer Status
 

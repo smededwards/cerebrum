@@ -1,3 +1,8 @@
+---
+title: Mantarray Directory
+type: index
+parent_record: '[[Projects/Minerva/Mantarray/Mantarray|Mantarray]]'
+---
 # Mantarray Directory
 
 [[Projects/Minerva/Mantarray/Mantarray|Mantarray]]

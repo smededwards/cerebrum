@@ -34,16 +34,16 @@ Corrected against the current vault tree, local Developer folders, live Drive fo
 | Libra | Area | [Areas/Zeno/Libra/Libra.md](Areas/Zeno/Libra/Libra.md) | `N/A` | `Cerebrum/Areas/Zeno/Libra` | Drive verified |
 | Artemis | Project | [Projects/Artemis/Artemis.md](Projects/Artemis/Artemis.md) | `N/A` | `Cerebrum/Projects/Artemis` | Drive verified |
 | Effemeral | Project | [Projects/Minerva/Effemeral/Effemeral.md](Projects/Minerva/Effemeral/Effemeral.md) | `~/Developer/effemeral/effemeral.fm` | `Cerebrum/Projects/Minerva/Effemeral` | Drive verified |
-| Flux | Project | [Projects/Minerva/Aeon/Flux/Flux.md](Projects/Minerva/Aeon/Flux/Flux.md) | `N/A` | `Cerebrum/Projects/Minerva/Aeon/Flux` | Drive verified |
+| Flux | Feature | [Projects/Minerva/Aeon/Flux/Flux Feature.md](Projects/Minerva/Aeon/Flux/Flux%20Feature.md) | `N/A` | `Cerebrum/Projects/Minerva/Aeon/Flux` | Drive verified |
 | Medusa | Project | [Projects/Medusa/Medusa.md](Projects/Medusa/Medusa.md) | `N/A` | `Cerebrum/Projects/Medusa` | Divorce and broader court records; child-arrangements work is in Themis |
 | Themis | Project | [Projects/Themis/Themis.md](Projects/Themis/Themis.md) | `N/A` | `Cerebrum/Projects/Themis` | Drive folder created and verified |
 | Minerva | Project | [Projects/Minerva/Minerva.md](Projects/Minerva/Minerva.md) | `N/A` | `Cerebrum/Projects/Minerva` | Drive verified |
 | Mantarray | Project | [Projects/Minerva/Mantarray/Mantarray.md](Projects/Minerva/Mantarray/Mantarray.md) | `N/A` | `Cerebrum/Projects/Minerva/Mantarray` | Drive verified |
 | Rosetta | Project | [Projects/Minerva/Rosetta/Rosetta.md](Projects/Minerva/Rosetta/Rosetta.md) | `N/A` | `Cerebrum/Projects/Minerva/Rosetta` | Drive folder created and verified |
-| Oishin (app/repo: Oisin) | Project | [Projects/Minerva/Oishin/Oishin.md](Projects/Minerva/Oishin/Oishin.md) | `~/Developer/oisin` | `Cerebrum/Projects/Minerva/Oishin` | Vault name differs; unresolved |
+| Oisin | Project | [Projects/Minerva/Oisin/Oisin.md](Projects/Minerva/Oisin/Oisin.md) | `~/Developer/oisin` | `Cerebrum/Projects/Minerva/Oishin` | Drive folder retains its original name |
 | Plutus | Area | [Areas/Plutus/Plutus.md](Areas/Plutus/Plutus.md) | `N/A` | `Cerebrum/Areas/Plutus` | CSV type/path corrected |
 | Aeon | Project | [Projects/Minerva/Aeon/Aeon.md](Projects/Minerva/Aeon/Aeon.md) | `~/Developer/portfolio/aeon` | `Cerebrum/Projects/Minerva/Aeon` | Drive verified |
-| Auger | Project | [Projects/Minerva/Rune/Auger/Auger.md](Projects/Minerva/Rune/Auger/Auger.md) | `N/A` | `Cerebrum/Projects/Minerva/Rune/Auger` | Drive verified |
+| Augur | Feature | [Projects/Minerva/Rune/Augur/Augur Feature.md](Projects/Minerva/Rune/Augur/Augur%20Feature.md) | `N/A` | `Cerebrum/Projects/Minerva/Rune/Auger` | Drive verified |
 | Obel | Project | [Projects/Minerva/Obel/Obel.md](Projects/Minerva/Obel/Obel.md) | `~/Developer/portfolio/obel` | `Cerebrum/Projects/Minerva/Obel` | Drive verified |
 | Portfolio | Project | [Projects/Minerva/Portfolio/Portfolio.md](Projects/Minerva/Portfolio/Portfolio.md) | `~/Developer/portfolio/portfolio` | `Cerebrum/Projects/Minerva/Portfolio` | Drive verified |
 | Rune | Project | [Projects/Minerva/Rune/Rune.md](Projects/Minerva/Rune/Rune.md) | `~/Developer/portfolio/rune` | `Cerebrum/Projects/Minerva/Rune` | Drive verified |

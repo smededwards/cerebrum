@@ -3,10 +3,11 @@ title: "Mantarray"
 aliases:
   - mantarray
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-20"
+last_updated: "2026-12-26"
 status: active
-intention: "Mantarray covers freelance web development."
+intention: "The planned home for freelance web development and client projects. Little work has started so far."
 tags:
   - project/mantarray
 priority: medium
@@ -20,11 +21,7 @@ review_date: null
 
 ## Role
 
-Mantarray covers freelance web development.
-
-## Name
-
-Mantarray is the chosen project spelling and has no established meaning assigned to it.
+The planned home for freelance web development and client projects. Little work has started so far.
 
 ## Developer Status
 

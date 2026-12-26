@@ -2,25 +2,25 @@
 title: "Flux"
 aliases:
   - flux
-type: project
+type: feature
+parent_record: "[[Projects/Minerva/Aeon/Aeon|Aeon]]"
 created: "2026-12-19"
-last_updated: "2026-12-20"
+last_updated: "2026-12-26"
 status: active
-intention: "Flux supports the portfolio functionality and plugin customisations that sit within Aeon."
+intention: "Synchronise WordPress content between environments as a feature of Aeon. Flux shares Aeon’s repository and releases."
 tags:
-  - project/flux
+  - feature/flux
 priority: medium
-next_action: "decide whether Flux needs separate project tracking or should remain an Aeon feature."
 due_date: null
 review_date: null
 ---
-# Flux
+# Flux Feature
 
 [[Projects/Minerva/Aeon/Flux/Directory|Locations and source files]]
 
 ## Role
 
-Flux supports the portfolio functionality and plugin customisations that sit within Aeon.
+Synchronise WordPress content between environments as a feature of Aeon. Flux shares Aeon’s repository and releases.
 
 ## Name
 

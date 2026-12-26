@@ -2,6 +2,7 @@
 title: "Obel Developer and GitHub"
 type: directory-location
 directory_owner: "obel"
+parent_record: "[[Projects/Minerva/Obel/Obel|Obel]]"
 service: "Developer and GitHub"
 external_url: "https://github.com/smededwards/obel"
 path: "~/Developer/portfolio/obel"

@@ -1,6 +1,11 @@
+---
+title: Flux Directory
+type: index
+parent_record: '[[Projects/Minerva/Aeon/Flux/Flux Feature|Flux]]'
+---
 # Flux Directory
 
-[[Projects/Minerva/Aeon/Flux/Flux|Flux]]
+[[Projects/Minerva/Aeon/Flux/Flux Feature|Flux]]
 
 ## Drive Review
 
