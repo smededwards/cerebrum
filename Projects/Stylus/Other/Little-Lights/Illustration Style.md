@@ -10,8 +10,9 @@ aliases:
   - "Little Lights Illustration Style"
 medium: "Matte gouache"
 ---
+# Little Lights Illustration Style
 
-## Little Lights Illustration Style
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 ## Direction
 

@@ -8,8 +8,9 @@ tags:
 project: "Little Lights"
 topic: "Story memories"
 ---
-
 # Little Lights Story and Memory Questions
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 José and Mariana are turning three. The first stories can use short sentences, familiar gestures and gentle repetition. Each story can follow one moment we shared or one thing I've wondered about since we last saw each other.
 

@@ -1,6 +1,8 @@
 # Other
 
-Home for other types of writing that I'm currently working on
+[[Projects/Stylus/Stylus|Stylus]]
+
+This section collects writing outside poetry, including children's books and letters.
 
 - Children's book
   - [[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]

@@ -13,7 +13,9 @@ aliases:
 scenes:
   - "[[Projects/Stylus/Other/Little-Lights/Illustrations/Characters/Scenes/10-father-and-twins.png]]"
 ---
-## The Father
+# The Father
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 The twins' dad. He dreams about them while they are apart.
 

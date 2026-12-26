@@ -8,8 +8,9 @@ tags:
 project: "Little Lights"
 topic: "Worldbuilding"
 ---
-
 # Little Lights Worldbuilding Questions
+
+[[Projects/Stylus/Other/Little-Lights/Little Lights|Little Lights]]
 
 *Little Lights: Beyond the Birch Tree* begins with a father thinking about José and Mariana. The world can borrow from real places and memories, including Birchfield Road and the Liverpool waterfront, while leaving room for make-believe.
 

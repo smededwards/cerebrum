@@ -4,9 +4,9 @@ aliases:
   - stylus
 type: project
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Stylus covers writing and poetry work."
+intention: "The umbrella for personal writing projects, including poetry, books and other creative writing."
 tags:
   - project/stylus
 priority: medium
@@ -20,7 +20,7 @@ review_date: null
 
 ## Role
 
-Stylus covers writing and poetry work.
+The umbrella for personal writing projects, including poetry, books and other creative writing.
 
 ## Name
 

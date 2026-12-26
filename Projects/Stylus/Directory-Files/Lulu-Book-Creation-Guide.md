@@ -2,6 +2,7 @@
 title: "Lulu Book Creation Guide"
 type: directory-file
 directory_owner: "stylus"
+parent_record: "[[Projects/Stylus/Stylus|Stylus]]"
 external_service: Google Drive
 external_url: "https://drive.google.com/file/d/1qPrHJoe0ZHxbkSWhDK5MCCDEE80uptrK/view?usp=drivesdk"
 drive_path: "Cerebrum/Projects/Stylus/Docs"
