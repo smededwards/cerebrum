@@ -1,3 +1,8 @@
+---
+title: Chiron Directory
+type: index
+parent_record: '[[Areas/Chiron/Chiron|Chiron]]'
+---
 # Chiron Directory
 
 [[Areas/Chiron/Chiron|Chiron]]

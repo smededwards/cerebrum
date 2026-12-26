@@ -4,9 +4,9 @@ aliases:
   - artemis
 type: project
 created: "2026-12-15"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Artemis supports the search for suitable work, tracking opportunities, applications and follow-ups through to an outcome."
+intention: "Secure suitable work, primarily in web development. Research AI consulting, engineering leadership and non-technical leadership as well. Prioritise fully remote roles with employers hiring UK residents, including European employers. Consider limited hybrid attendance where practical and exclude fully office-based roles. Target £65k and upwards, and bring roles from £45k for evaluation. Research permanent, contract, freelance and part-time work. Keep application and offer decisions under your control."
 tags:
   - project/artemis
 priority: medium
@@ -24,7 +24,7 @@ Artemis is the Greek goddess associated with hunting, wild places and the moon.
 
 ## Desired Outcome
 
-Artemis supports the search for suitable work, tracking opportunities, applications and follow-ups through to an outcome.
+Secure suitable work, primarily in web development. Research AI consulting, engineering leadership and non-technical leadership as well. Prioritise fully remote roles with employers hiring UK residents, including European employers. Consider limited hybrid attendance where practical and exclude fully office-based roles. Target £65k and upwards, and bring roles from £45k for evaluation. Research permanent, contract, freelance and part-time work. Keep application and offer decisions under your control.
 
 ## Current Context
 

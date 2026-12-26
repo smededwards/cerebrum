@@ -1,4 +1,14 @@
+---
+title: Newsweek Backend Software Engineer Application
+type: project-plan
+parent_record: '[[Projects/Artemis/Artemis|Artemis]]'
+status: planned
+tags:
+- project/artemis
+---
 # Newsweek Backend Software Engineer Application
+
+[[Projects/Artemis/Artemis|Artemis]]
 
 ## Status
 

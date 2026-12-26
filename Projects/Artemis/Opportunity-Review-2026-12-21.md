@@ -8,6 +8,8 @@ tags: [project/artemis, review/job-search]
 ---
 # Opportunity Review — 2026-12-21
 
+[[Projects/Artemis/Artemis|Artemis]]
+
 I rechecked the 18 opportunity records (17 previously marked Watching and one closed) carried over from `Cerebrum-Arc` against employer, recruiter or application sources on 2026-12-21. "Active" means a current vacancy page or application route was visible; it does not mean candidate eligibility or fit is confirmed. Where the source routes conflict or an old form persists, the record is held for confirmation.
 
 Candidate-specific tailoring is limited to the evidence and criteria already recorded in the archived Artemis notes. A current CV/profile has not been supplied to Athena's Career Ops runtime, so these are preparation plans, not claims that every requirement is proven.
