@@ -2,6 +2,7 @@
 title: "16Personalities Profile"
 type: directory-file
 directory_owner: "perseus"
+parent_record: "[[Areas/Perseus/Perseus|Perseus]]"
 external_service: "Google Drive - PDF"
 external_url: "https://drive.google.com/file/d/1Oqk92UU9xz32a-s07Kss5xamxy5xfpUp/view"
 drive_path: "Cerebrum/Areas/Perseus/Personality Tests"

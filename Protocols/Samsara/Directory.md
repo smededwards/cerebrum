@@ -1,3 +1,8 @@
+---
+title: Samsara Directory
+type: index
+parent_record: '[[Protocols/Samsara/Samsara|Samsara]]'
+---
 # Samsara Directory
 
 [[Protocols/Samsara/Samsara|Samsara]]

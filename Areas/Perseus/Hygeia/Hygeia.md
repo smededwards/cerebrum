@@ -1,11 +1,13 @@
 ---
+title: "Hygeia"
 aliases:
-  - Hygieia
+  - hygieia
 type: area
 created: "2026-12-25"
 last_updated: "2026-12-25"
 status: active
 priority: medium
+due_date: null
 review_date: 2026-12-31
 intention: "Track my health, medication and supplements to support overall wellbeing, heart care and ADHD."
 tags:

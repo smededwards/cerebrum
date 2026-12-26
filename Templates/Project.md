@@ -1,6 +1,7 @@
 ---
 title: "{{title}}"
 type: project
+parent_record: ""
 created: "{{date:YYYY-MM-DD}}"
 last_updated: "{{date:YYYY-MM-DD}}"
 status: active

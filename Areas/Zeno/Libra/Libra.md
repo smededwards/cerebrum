@@ -3,6 +3,7 @@ title: "Libra"
 aliases:
   - libra
 type: area
+parent_record: "[[Areas/Zeno/Zeno|Zeno]]"
 created: "2026-12-19"
 last_updated: "2026-12-23"
 status: active
@@ -25,14 +26,6 @@ Libra tracks reading and book collections.
 ## Name
 
 Libra is Latin for "scales" and is the name of the Scales constellation.
-
-## Maintaining This Area
-
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
 
 ## Sources
 

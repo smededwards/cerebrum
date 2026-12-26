@@ -1,3 +1,7 @@
+---
+title: Protocols
+type: index
+---
 # Protocols
 
 - [[Protocols/Corvus/Corvus|Corvus]]

@@ -1,3 +1,8 @@
+---
+title: Lucian Directory
+type: index
+parent_record: '[[Protocols/Lucian/Lucian|Lucian]]'
+---
 # Lucian Directory
 
 [[Protocols/Lucian/Lucian|Lucian]]

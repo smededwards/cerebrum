@@ -40,6 +40,10 @@ Detailed records are stored in the [[Resources/Drive-Folders/perseus-drive-folde
 
 Keep credentials, official identifier values and detailed medical records out of this overview.
 
+## Related Areas
+
+- [[Areas/Perseus/Hygeia/Hygeia|Hygeia]] - health, medication and symptom tracking.
+
 ## Quick References
 
 - No separate Personal Details or Health Reference note is present in the live Perseus area. The Health Tracker has a populated `Health Context` timeline, but it is not a verified current contact or medication profile. Keep contact and medication details marked unverified until a current source is available; keep detailed identifiers and medical information out of this overview.
