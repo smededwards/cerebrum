@@ -1,4 +1,5 @@
 ---
+title: "Resources"
 type: index
 ---
 # Resources

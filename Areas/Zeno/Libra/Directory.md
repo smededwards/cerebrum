@@ -1,3 +1,8 @@
+---
+title: Libra Directory
+type: index
+parent_record: '[[Areas/Zeno/Libra/Libra|Libra]]'
+---
 # Libra Directory
 
 [[Areas/Zeno/Libra/Libra|Libra]]

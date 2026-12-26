@@ -2,6 +2,7 @@
 title: "DISC and Learning Styles"
 type: directory-file
 directory_owner: "perseus"
+parent_record: "[[Areas/Perseus/Perseus|Perseus]]"
 external_service: "Google Drive - PDF"
 external_url: "https://drive.google.com/file/d/1takdy5W3I-4iMFtq9p2OiQFsc8eVwv75/view"
 drive_path: "Cerebrum/Areas/Perseus/Personality Tests"

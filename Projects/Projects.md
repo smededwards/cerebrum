@@ -1,3 +1,7 @@
+---
+title: Projects
+type: index
+---
 # Projects
 
 - [[Projects/Artemis/Artemis|Artemis]]

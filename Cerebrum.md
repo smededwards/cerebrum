@@ -1,3 +1,18 @@
+---
+title: Cerebrum
+type: system
+created: null
+last_updated: '2026-12-25'
+status: active
+intention: Keep personal knowledge, decisions and instructions in the live Markdown
+  vault.
+tags:
+- system/cerebrum
+priority: medium
+next_action: ''
+due_date: null
+review_date: null
+---
 # Cerebrum
 
 > "Your mind is for having ideas, not holding them."

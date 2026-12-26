@@ -1,3 +1,7 @@
+---
+title: Areas
+type: index
+---
 # Areas
 
 - [[Areas/Apollo/Apollo|Apollo]]

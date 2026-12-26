@@ -1,4 +1,5 @@
 ---
+title: "Dashboard"
 type: dashboard
 ---
 # Dashboard

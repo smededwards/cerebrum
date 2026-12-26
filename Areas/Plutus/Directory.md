@@ -1,3 +1,8 @@
+---
+title: Plutus Directory
+type: index
+parent_record: '[[Areas/Plutus/Plutus|Plutus]]'
+---
 # Plutus Directory
 
 [[Areas/Plutus/Plutus|Plutus]]

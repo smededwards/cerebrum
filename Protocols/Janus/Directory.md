@@ -1,3 +1,8 @@
+---
+title: Janus Directory
+type: index
+parent_record: '[[Protocols/Janus/Janus|Janus]]'
+---
 # Janus Directory
 
 [[Protocols/Janus/Janus|Janus]]
