@@ -2,6 +2,7 @@
 title: "Aeon Developer and GitHub"
 type: directory-location
 directory_owner: "aeon"
+parent_record: "[[Projects/Minerva/Aeon/Aeon|Aeon]]"
 service: "Developer and GitHub"
 external_url: "https://github.com/smededwards/aeon"
 path: "~/Developer/portfolio/aeon"

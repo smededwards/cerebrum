@@ -1,3 +1,8 @@
+---
+title: Aeon Directory
+type: index
+parent_record: '[[Projects/Minerva/Aeon/Aeon|Aeon]]'
+---
 # Aeon Directory
 
 [[Projects/Minerva/Aeon/Aeon|Aeon]]
@@ -13,3 +18,10 @@ Checked 2026-12-23. The Drive folder contains the Flux Project folder and no dir
 ## Drive Files
 
 ![[Bases/Directories/aeon-drive-files.base#Drive Files]]
+
+## Reference links
+
+### Location references
+
+- [[Resources/Directory-Locations/aeon-developer-github|Aeon Developer and GitHub]]
+- [[Resources/Directory-Locations/flux-project-folder|Flux Project Folder]]

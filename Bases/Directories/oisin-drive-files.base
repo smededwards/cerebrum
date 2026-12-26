@@ -3,7 +3,7 @@ filters:
     - file.ext == "md"
     - file.basename.lower() != "readme"
     - note.type == "directory-file"
-    - note.directory_owner == "oishin"
+    - note.directory_owner == "oisin"
 properties:
   file.name:
     displayName: File

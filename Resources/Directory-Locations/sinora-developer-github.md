@@ -2,6 +2,7 @@
 title: "Sinora Developer and GitHub"
 type: directory-location
 directory_owner: "sinora"
+parent_record: "[[Projects/Minerva/Sinora/Sinora|Sinora]]"
 service: "Developer and GitHub"
 external_url: "https://github.com/smededwards/sinora"
 path: "~/Developer/sinora"

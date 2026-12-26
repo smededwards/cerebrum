@@ -1,3 +1,8 @@
+---
+title: Rosetta Directory
+type: index
+parent_record: '[[Projects/Minerva/Rosetta/Rosetta|Rosetta]]'
+---
 # Rosetta Directory
 
 [[Projects/Minerva/Rosetta/Rosetta|Rosetta]]

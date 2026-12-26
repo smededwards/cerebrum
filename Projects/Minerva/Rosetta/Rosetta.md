@@ -3,10 +3,11 @@ title: "Rosetta"
 aliases:
   - rosetta
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-23"
-last_updated: "2026-12-23"
+last_updated: "2026-12-26"
 status: active
-intention: "Build a small app that produces transcripts from social media URLs, including Facebook and YouTube."
+intention: "Capture information from video and social media URLs as transcripts for personal use. Commercial development is outside its current scope."
 tags:
   - project/rosetta
 priority: medium
@@ -20,11 +21,11 @@ review_date: null
 
 ## Role
 
-The project is a small app that allows a user to get a transcript from a social media URL, such as Facebook, Youtube etc.
+Capture information from video and social media URLs as transcripts for personal use. Commercial development is outside its current scope.
 
 ## Name
 
-The **Rosetta Stone** is an ancient Egyptian slab carved in 196 BC with the same royal decree in three scripts—hieroglyphs, Demotic, and Ancient Greek—which gave scholars the breakthrough needed to decipher Egyptian hieroglyphs
+The Rosetta Stone carries the same royal decree in hieroglyphic, Demotic and Greek scripts. It helped scholars decipher Egyptian hieroglyphs.
 
 ## Sources
 

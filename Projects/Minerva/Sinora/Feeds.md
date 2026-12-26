@@ -1,4 +1,13 @@
+---
+title: Sinora feed list
+type: project-reference
+parent_record: '[[Projects/Minerva/Sinora/Sinora|Sinora]]'
+tags:
+- project/sinora
+---
 # Sinora feed list
+
+[[Projects/Minerva/Sinora/Sinora|Sinora]]
 
 Snapshot from the Inoreader OPML export `Inoreader Feeds 20261207.xml`. Labels and tags reflect the OPML folder names; this is not a live database export.
 

@@ -3,10 +3,11 @@ title: "Rune"
 aliases:
   - rune
 type: project
+parent_record: "[[Projects/Minerva/Minerva|Minerva]]"
 created: "2026-12-19"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 status: active
-intention: "Rune covers portfolio block-editor customisations."
+intention: "Provide reusable WordPress block-editor controls, patterns and customisations. Develop for Portfolio first, with future sites in mind."
 tags:
   - project/rune
 priority: medium
@@ -20,7 +21,7 @@ review_date: null
 
 ## Role
 
-Rune covers portfolio block-editor customisations.
+Provide reusable WordPress block-editor controls, patterns and customisations. Develop for Portfolio first, with future sites in mind.
 
 ## Name
 
@@ -28,7 +29,7 @@ A rune is a letter or symbol from an early Germanic writing system, and the word
 
 ## Developer Status
 
-Rune is in `/Users/smededwards/Developer/portfolio/rune`. Its package reports `0.3.1`; the Portfolio Composer manifest requires `~0.4.1`. The local branch is `refactor/scss-nesting-pseudo-elements`; its working tree was clean on 19 December 2026. Rune's README documents an `Augur` feature; no `Auger` code component was found in this repository.
+Rune is in `/Users/smededwards/Developer/portfolio/rune`. Its package reports `0.3.1`; the Portfolio Composer manifest requires `~0.4.1`. The local branch is `refactor/scss-nesting-pseudo-elements`; its working tree was clean on 19 December 2026. Rune’s README documents Augur, its editor-assistance feature.
 
 ## Sources
 
@@ -36,4 +37,4 @@ Rune is in `/Users/smededwards/Developer/portfolio/rune`. Its package reports `0
 
 ## Related Records
 
-- [[Projects/Minerva/Rune/Auger/Auger|Auger]]
+- [[Projects/Minerva/Rune/Augur/Augur Feature|Augur]]
