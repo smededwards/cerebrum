@@ -2,6 +2,7 @@
 title: "Job Search Artemis"
 type: directory-file
 directory_owner: "artemis"
+parent_record: "[[Projects/Artemis/Artemis|Artemis]]"
 external_service: "Google Drive - Google Sheets"
 external_url: "https://docs.google.com/spreadsheets/d/168TUEYmdTui_vDWlwK2nTKJS5GYzggxi_nTjCTTPSDg/edit"
 drive_path: "Cerebrum/Projects/Artemis"

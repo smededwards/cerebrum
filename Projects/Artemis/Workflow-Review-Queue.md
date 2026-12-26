@@ -8,6 +8,8 @@ tags: [project/artemis, workflow/job-search]
 ---
 # Artemis Workflow Review Queue
 
+[[Projects/Artemis/Artemis|Artemis]]
+
 Pause further Career Ops setup and implementation. Review both systems, then decide which parts would improve Artemis while keeping its human-readable decisions, application reasoning and records in Artemis.
 
 ## 1. Career Ops
